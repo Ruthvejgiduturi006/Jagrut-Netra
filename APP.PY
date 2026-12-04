@@ -16,13 +16,13 @@ y = "2020-03-16"
 a = int(x[8:10]) 
 b = int(y[8:10]) 
   
-if a > b: 
-    m = a - b 
-    t = b 
+if a < b: 
+    m =b - a 
+    t = a 
   
 else: 
-    m = b - a 
-    t = a 
+    m = a - b 
+    t = b
 print(t) 
   
 low_price = "" 
